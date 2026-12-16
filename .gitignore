@@ -1,0 +1,9 @@
+# App Lab build cache / Python venv
+.cache/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
