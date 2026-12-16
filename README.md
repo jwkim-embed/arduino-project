@@ -26,12 +26,25 @@ UNO Q의 MCU와 MPU가 일을 나누어 맡습니다. MCU는 조이스틱과 버
 
 버튼은 내부 풀업(`INPUT_PULLUP`)을 쓰므로 외부 저항이 필요 없습니다.
 
+### 회로도
+
+![회로도](images/circuit.png)
+
+> 회로 시뮬레이터에 UNO Q 부품이 없어 UNO 보드로 그렸습니다. 핀 배치는 UNO Q와 같습니다.
+
+## 하우징
+
+![하우징 3D 모델](images/housing.png)
+
+보드와 부품을 넣는 상자를 3D 모델로 설계했습니다.
+
 ## 폴더 구조
 
 ```
 앱 폴더/
 ├── app.yaml           # 앱 설정 (웹 포트 8080)
 ├── README.md
+├── images/           # README용 회로도, 하우징 사진
 ├── python/
 │   └── main.py        # MPU: 판정, 점수, 웹 서버와 게임 화면
 └── sketch/
