@@ -165,3 +165,4 @@ MCU (sketch.ino) ── on_lane, on_hit ──▶ MPU (main.py) ◀── HTTP �
 - **MCU:** C++ (Arduino), Arduino_RouterBridge
 - **MPU:** Python 표준 라이브러리(`http.server`, `threading`, `queue`), `arduino.app_utils`
 - **화면:** HTML, CSS, JavaScript (Canvas, Web Audio API)
+- **센서:** 조이스틱, 버튼, 피에조 부저
